@@ -23,7 +23,7 @@ Identify customers who are likely to leave the bank (churn) based on features.
 
 ## Dataset
 - Dataset: *Churn_Modelling.csv*
-- Source: Kaggle
+- Source: Kaggl
 
 ---
 
